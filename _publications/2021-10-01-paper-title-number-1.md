@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Multi-objective Collaborative Optimization Algorithm for Heterogeneous Cooperative Tasks Based on Conflict Resolution"
 collection: publications
 category: conferences
