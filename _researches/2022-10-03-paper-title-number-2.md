@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Autonomous driving vehicle passing through an intersection in an open scene"
 collection: researches
 category: conferences

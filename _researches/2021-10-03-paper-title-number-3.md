@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Other projects and robot debugging videos"
 collection: researches
 category: conferences

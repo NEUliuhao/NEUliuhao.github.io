@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Autonomous Exploration in Buildings with Climbable Robots"
 # collection: researches
 category: conferences

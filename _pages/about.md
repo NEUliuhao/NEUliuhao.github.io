@@ -22,6 +22,6 @@ My research focuses on:
 - **motion planning**
 - **multi-objective planning**
 
-Please find details about recent research projects under Research.
+Please find details about recent research projects under Projects.
 
 
