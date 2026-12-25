@@ -11,36 +11,24 @@ redirect_from:
 
 Education
 ======
+* **PhD in Mining Engineering (in progress)**, The University of Queensland, Australia, 2026 - present  
+  * School of Mechanical and Mining Engineering  
+  * Topic: Effect of overburden properties on dozer push productivity in open-pit mines  
 * **M.S. in Control Science and Engineering**, Northeastern University, China, 2020.09 - 2023.07  
-  * GPA: 6.13/7
-  * Thesis: Heterogeneous multi-agent collaborative task allocation and path planning  
+  * GPA: 6.13/7  
 * **B.S. in Measurement and Control Technology and Instruments**, Northeast Electric Power University, China, 2015.09 - 2019.07  
-  * GPA: 5.26/7
-  * Thesis: Comparison of image enhancement algorithms based on MATLAB  
-
-Language proficency
-======
-PTE: overall 73
-
-![picture 0](../images/pte.png)  
+  * GPA: 5.26/7  
 
 Work experience
 ======
-* **Summer 2023: Robot algorithm researcher**  
-  * Tsinghua University  
-  * Duties included: Developing climbing robot planning algorithm and simulation environment for various robots in the lab.   
+* **Engineer**, Qiyuan Laboratory, Beijing, 2023.07 - 2026.07  
+  * Haulage improvement for an open-pit coal mine (2024.03 - 2025.06): haul road and ramp condition, fuel use by road section, and truck fleet capacity as the pit deepens  
+  * External waste dump planning (2025.08 - 2026.05): remaining dump capacity, dumping sequence, and rerouting options during local closures  
 
-* **Winter 2021: Algorithm developer**  
-  * Sensetime  
-  * Duties included: Participate in the development of L2 level autopilot system and conduct actual vehicle debugging.  
-
-  
 Skills
 ======
-* **Software:** MATLAB, Blender, Gazebo, Carsim, Prescan, Apollo  
-* **Programming:** C/C++, ROS, Python, PyTorch, Eigen, Nlopt, Ipopt, Mosek, OSQP  
-* **Algorithms:** Dijkstra, ARA\*, JPS, Hybrid A\*, MRA\*, RRT, RRT\*, Lattice Planner, PID, LQR, Stanley, Pure Pursuit  
-* **Engineering:** Design appropriate simulation systems and model robots, extract innovations from actual projects  
+* **Open-pit planning:** haulage and ramp checks, fleet capacity, dump capacity and sequencing, dozer push productivity  
+* **Data analysis:** dispatch, survey and monitoring records, Python, EDEM  
 
 Publications
 ======
@@ -48,11 +36,7 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
-  
-Service and leadership
+Language proficiency
 ======
-* Often serve as a project leader in the laboratory, leading the team to develop software.
+PTE: overall 73
 
-* Led the team to participate in robot-related competitions and achieved excellent results.
-
-* As an engineer, he collaborated with other team members in the L2 autopilot team to achieve highway assisted driving
