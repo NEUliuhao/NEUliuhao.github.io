@@ -2,7 +2,7 @@
 title: "Mining Site"
 collection: researches
 permalink: /projects/mining-site/
-excerpt: "Site photographs from open-pit mining areas."
+excerpt: ""
 hide_date: true
 images:
   - /images/projects/mining-site/01.jpg
@@ -32,7 +32,5 @@ photos:
   - src: /images/projects/mining-site/11.jpg
     caption: "Levelled ground at the mine site"
 ---
-
-Site photographs from open-pit mining areas, covering loading, haulage and dumping.
 
 {% include photo-gallery.html %}

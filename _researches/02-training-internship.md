@@ -2,7 +2,7 @@
 title: "Training and Internship"
 collection: researches
 permalink: /projects/training-internship/
-excerpt: "Photographs and video from training and internship, including a smelting plant and a classroom session."
+excerpt: ""
 hide_date: true
 images:
   - /images/projects/training-internship/01.jpg
@@ -32,8 +32,6 @@ photos:
   - src: /images/projects/training-internship/11.jpg
     caption: "Classroom session, seen from the back rows"
 ---
-
-Photographs and video from training and internship, including a smelting plant and a classroom session.
 
 {% include photo-gallery.html %}
 
