@@ -1,4 +1,5 @@
 ---
+published: false
 title: "A bounded near-bottom cruise trajectory planning algorithm for underwater vehicles"
 collection: publications
 category: manuscripts
