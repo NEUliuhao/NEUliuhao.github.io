@@ -2,7 +2,7 @@
 title: "Training and Internship"
 collection: researches
 permalink: /projects/training-internship/
-excerpt: "Photographs from training and internship at a smelting plant."
+excerpt: "Photographs and video from training and internship, including a smelting plant and a classroom session."
 hide_date: true
 images:
   - /images/projects/training-internship/01.jpg
@@ -27,8 +27,20 @@ photos:
     caption: "Operating platform"
   - src: /images/projects/training-internship/09.jpg
     caption: "Equipment along the operating platform"
+  - src: /images/projects/training-internship/10.jpg
+    caption: "Classroom session with a photo of mining haul trucks on screen"
+  - src: /images/projects/training-internship/11.jpg
+    caption: "Classroom session, seen from the back rows"
 ---
 
-Photographs from training and internship at a smelting plant.
+Photographs and video from training and internship, including a smelting plant and a classroom session.
 
 {% include photo-gallery.html %}
+
+Video
+======
+
+<video width="320" controls playsinline preload="metadata">
+  <source src="/images/projects/training-internship/plant-walk.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
