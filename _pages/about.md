@@ -1,26 +1,22 @@
 ---
 permalink: /
-title: "Short Bio"
+title: "About"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a PhD researcher in mining engineering at The University of Queensland. My research looks at how the properties of overburden affect dozer push productivity in open-pit mines.
+I am a PhD student in the School of Mechanical and Mining Engineering at The University of Queensland. I study how overburden behaves in front of a dozer blade, and how fragmentation, moisture and push distance change what a dozer can move.
 
-From 2023 to 2026 I was an engineer at Qiyuan Laboratory in Beijing. My mining work there was on production planning for an open-pit coal mine, covering haulage improvement and external waste dump planning.
-
-I hold a master's degree in control science and engineering from Northeastern University, China (2020 to 2023), and a bachelor's degree in measurement and control technology and instrumentation from Northeast Electric Power University, China (2015 to 2019).
-
-<!-- This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and markdown files, add your own PDFs and other content, and have your own site for free, with no ads! -->
+Before coming to UQ, I was an engineer at Qiyuan Laboratory in Beijing, where I worked on haulage and waste dumps at an open-pit coal mine. I received my master's degree from Northeastern University, China, and my bachelor's degree from Northeast Electric Power University, China.
 
 Research Interests
 ======
 
-- **Overburden removal:** how material properties affect dozer push productivity
-- **Mine haulage:** haul road and ramp condition, and truck fleet capacity as pits deepen
-- **Waste dump planning:** dump capacity, dumping sequence and staged development
-- **Site data analysis:** using dispatch, survey and monitoring records to support production planning
+- Dozer push and blade-material interaction
+- Overburden properties and fragmentation
+- Discrete element modelling
+- Haul roads and waste dumps in open-pit mines
 
-
+I am at an early stage of my PhD and will share new work here as it develops. You are welcome to follow along, and if you work on related topics or would like to chat, feel free to [email me](mailto:liu_hao97@hotmail.com).

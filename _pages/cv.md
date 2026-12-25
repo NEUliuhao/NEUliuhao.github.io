@@ -11,24 +11,15 @@ redirect_from:
 
 Education
 ======
-* **PhD in Mining Engineering (in progress)**, The University of Queensland, Australia, 2026 - present  
-  * School of Mechanical and Mining Engineering  
-  * Topic: Effect of overburden properties on dozer push productivity in open-pit mines  
-* **M.S. in Control Science and Engineering**, Northeastern University, China, 2020.09 - 2023.07  
-  * GPA: 6.13/7  
-* **B.S. in Measurement and Control Technology and Instruments**, Northeast Electric Power University, China, 2015.09 - 2019.07  
-  * GPA: 5.26/7  
+* **PhD, Mechanical and Mining Engineering**, The University of Queensland, 2026 - present  
+  * Overburden properties and dozer push productivity in open-pit mines  
+* **M.S., Control Science and Engineering**, Northeastern University, China, 2020 - 2023  
+* **B.S., Measurement and Control Technology and Instruments**, Northeast Electric Power University, China, 2015 - 2019  
 
-Work experience
+Experience
 ======
-* **Engineer**, Qiyuan Laboratory, Beijing, 2023.07 - 2026.07  
-  * Haulage improvement for an open-pit coal mine (2024.03 - 2025.06): haul road and ramp condition, fuel use by road section, and truck fleet capacity as the pit deepens  
-  * External waste dump planning (2025.08 - 2026.05): remaining dump capacity, dumping sequence, and rerouting options during local closures  
-
-Skills
-======
-* **Open-pit planning:** haulage and ramp checks, fleet capacity, dump capacity and sequencing, dozer push productivity  
-* **Data analysis:** dispatch, survey and monitoring records, Python, EDEM  
+* **Engineer**, Qiyuan Laboratory, Beijing, 2023 - 2026  
+  * Haulage and waste dump planning for an open-pit coal mine  
 
 Publications
 ======
@@ -36,7 +27,10 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
-Language proficiency
+Skills
 ======
-PTE: overall 73
+* Python, MATLAB, C/C++, EDEM  
 
+Languages
+======
+* Chinese (native), English  
